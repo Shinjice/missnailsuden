@@ -61,7 +61,7 @@ p + p { margin-top: .7rem; }
 .omslag > * { border-radius: var(--rond); overflow: hidden; }
 .omslag > img { width: 42%; }
 .omslag > div { flex: 1; background: var(--salie); padding: 3.2rem; display: flex; flex-direction: column; color: var(--bos); }
-.omslag .logo { width: 17rem; height: auto; border-radius: 0; margin-bottom: auto; }
+.omslag .logo { width: 25rem; max-width: 100%; height: auto; border-radius: 0; margin-bottom: auto; }
 .omslag h1 { font-size: 8.2rem; line-height: .95; letter-spacing: -.045em; }
 .omslag p { margin-top: 1.6rem; font-size: 1.15rem; }
 
@@ -74,9 +74,10 @@ p + p { margin-top: .7rem; }
 /* Logo */
 .logovlak { display: grid; place-items: center; border-radius: var(--rond); padding: 1.4rem; }
 .logovlak img { width: 100%; height: auto; max-width: 15rem; border-radius: 0; }
-.vrij { position: relative; padding: 3.4rem; border: 1.5px dashed #5f8a6b; }
-.vrij img { max-width: 24rem; }
-.vrij i { position: absolute; width: 3.4rem; height: 3.4rem; display: grid; place-items: center; background: var(--salie); color: var(--bos); font: 400 1.3rem var(--serif); }
+.schaduw { filter: drop-shadow(0 .06rem .07rem rgb(15 62 23 / .3)) drop-shadow(0 .2rem .4rem rgb(15 62 23 / .2)); }
+.vrij { position: relative; padding: 2.3rem; border: 1.5px dashed #5f8a6b; }
+.vrij img { max-width: 29rem; }
+.vrij i { position: absolute; width: 2.3rem; height: 2.3rem; display: grid; place-items: center; background: var(--salie); color: var(--bos); font: 400 1.3rem var(--serif); }
 .vrij i:nth-of-type(1) { top: 0; left: 0; } .vrij i:nth-of-type(2) { bottom: 0; right: 0; }
 .varianten { display: grid; grid-template: 1fr 1fr / repeat(3, 1fr); gap: 1rem 1rem; }
 .varianten figure, .gebruik figure { display: flex; flex-direction: column; min-height: 0; }
@@ -84,7 +85,7 @@ p + p { margin-top: .7rem; }
 figcaption { margin-top: .55rem; font-size: .9rem; line-height: 1.4; }
 figcaption b { font-weight: 500; color: var(--bos); }
 .gebruik { display: grid; grid-template: 1fr 1fr / repeat(4, 1fr); gap: 1.1rem 1rem; }
-.gebruik .logovlak img { max-width: 10rem; position: relative; }
+.gebruik .logovlak img { max-width: 12.5rem; position: relative; }
 .gebruik .logovlak .achter { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
 
 /* Kleur */
@@ -129,7 +130,7 @@ dl.rijen > div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padd
 /* Drukwerk en social */
 .kaartje { aspect-ratio: 85 / 55; border-radius: .5rem; display: flex; padding: 1.4rem; color: var(--bos); }
 .kaartje.voor { display: grid; place-items: center; background: var(--salie); }
-.kaartje.voor img { width: 56%; height: auto; border-radius: 0; }
+.kaartje.voor img { width: 82%; height: auto; border-radius: 0; }
 .kaartje.achter { background: var(--papier); flex-direction: column; justify-content: space-between; box-shadow: inset 0 0 0 1px var(--lijn); }
 .kaartje.achter .serif { font-size: 1.75rem; line-height: 1.05; letter-spacing: -.02em; }
 .prijskaart { background: var(--limoen); border-radius: .5rem; padding: 1.9rem; color: var(--bos); }
@@ -140,9 +141,9 @@ dl.rijen > div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padd
 .vierkant > .achter { position: absolute; inset: 0; border-radius: 0; }
 .vierkant .serif { font-size: 2.75rem; line-height: 1; letter-spacing: -.035em; }
 .vierkant .pil { position: relative; margin-top: auto; align-self: flex-start; padding: .45rem .95rem; border-radius: 999px; background: var(--papier); color: var(--bos); font-size: .95rem; }
-.vierkant .logo { width: 5.6rem; height: auto; margin-top: auto; border-radius: 0; }
+.vierkant .logo { width: 11rem; height: auto; margin-top: auto; border-radius: 0; }
 .profiel { width: 10rem; height: 10rem; border-radius: 50%; background: var(--salie); display: grid; place-items: center; flex: none; }
-.profiel img { width: 72%; height: auto; border-radius: 0; }
+.profiel img { width: 100%; height: 100%; border-radius: 50%; }
 table { width: 100%; border-collapse: collapse; text-align: left; }
 th { font-weight: 500; color: var(--bos); }
 th, td { padding: .6rem 1rem .6rem 0; border-bottom: 1px solid var(--lijn); vertical-align: top; }
@@ -174,7 +175,7 @@ th, td { padding: .6rem 1rem .6rem 0; border-bottom: 1px solid var(--lijn); vert
   .lakken { grid-template-columns: repeat(3, 1fr); }
   .opbouw > div { grid-template-columns: 1fr; gap: 4px; }
   .foto { min-height: 240px; }
-  .vrij { padding: 2.6rem; } .vrij i { width: 2.6rem; height: 2.6rem; }
+  .vrij { padding: 1.6rem; } .vrij i { width: 1.6rem; height: 1.6rem; font-size: 1rem; }
   .aa { font-size: 110px; }
   .kolommen { grid-template-columns: 1fr; font-size: 16px; }
   .telefoon { max-width: 220px; }
