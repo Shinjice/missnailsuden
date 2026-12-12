@@ -241,7 +241,11 @@
   };
   const kaart = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`Miss Nails, ${S.adres}`);
   regel("Adres", [S.adres ? el("a", S.adres, { href: kaart, target: "_blank", rel: "noopener" }) : "Adres volgt"]);
-  regel("Openingstijden", S.openingstijden.length ? S.openingstijden.map((o) => `${o.dagen}: ${o.tijd.replaceAll(" ", " ")}`) : ["Tijden volgen"]);
+  regel("Openingstijden", S.openingstijden.length ? S.openingstijden.map((o) => {
+    const r = el("span", o.dagen + ": ");
+    r.append(el("span", o.tijd, { className: "tijd" })); // de tijd blijft op één regel
+    return r;
+  }) : ["Tijden volgen"]);
   regel("Telefoon", [S.telefoon ? el("a", S.telefoon, { href: tel }) : "Nummer volgt"]);
   if (S.instagram) regel("Instagram", [el("a", "@" + S.instagram, { href: "https://www.instagram.com/" + S.instagram })]);
 
