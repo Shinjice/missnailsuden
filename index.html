@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miss Nails & Spa, nagelstudio in Uden</title>
+<meta name="description" content="Nagelstudio in Uden voor gellak, BIAB, acryl, nail art, manicure en pedicure. Bekijk de prijzen en maak je afspraak via WhatsApp.">
+<meta name="theme-color" content="#fffefc">
+<link rel="icon" type="image/svg+xml" href="fotos/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap">
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body id="top">
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+
+<header class="kop">
+  <a class="merk" href="#top"><img src="fotos/logo.svg" width="1180" height="710" alt="Miss Nails & Spa, naar boven"></a>
+  <nav aria-label="Hoofdmenu">
+    <a href="#behandelingen">Behandelingen</a>
+    <a href="#over-ons">Over ons</a>
+    <a href="#vragen">Vragen</a>
+    <a href="#bezoek">Bezoek</a>
+  </nav>
+  <a class="knop" href="#afspraak">Afspraak maken</a>
+</header>
+
+<main id="inhoud">
+  <section class="hero">
+    <div class="hero-tekst">
+      <span class="label">Nieuw in Uden</span>
+      <h1>Welke kleur wordt het?</h1>
+      <p>Kies een nagel en een afwerking. Wij zetten ze klaar in je afspraak.</p>
+    </div>
+    <fieldset class="waaier">
+      <legend class="sr">Kleur</legend>
+      <canvas id="hero-beeld" aria-hidden="true"></canvas>
+      <div id="kleuren"></div>
+      <span class="kleurnaam" id="kleurnaam" aria-hidden="true"></span>
+    </fieldset>
+    <a class="hero-actie" href="#afspraak">Afspraak maken</a>
+    <fieldset class="afwerking" id="afwerking">
+      <legend class="sr">Afwerking</legend>
+      <div>
+        <b aria-hidden="true">Afwerking</b>
+        <div class="keuze">
+          <label><input type="radio" name="heroafwerking" value="Glans" checked><span>Glans</span></label>
+          <label><input type="radio" name="heroafwerking" value="French"><span>French</span></label>
+          <label><input type="radio" name="heroafwerking" value="Chroom"><span>Chroom</span></label>
+        </div>
+      </div>
+    </fieldset>
+  </section>
+
+  <section class="over" id="over-ons">
+    <div class="over-tekst">
+      <h2>Een nagelstudio in Uden, voor handen die gezien mogen worden.</h2>
+      <p>Bij Miss Nails & Spa is een behandeling meer dan mooie nagels. Het is een moment voor jezelf: om te ontspannen, bij te praten en met een glimlach weer naar buiten te gaan.</p>
+      <p>Kom binnen met een idee, een foto of alleen een kleur. We kijken samen welke vorm en lengte bij je handen passen, en nemen daarna de tijd om het netjes te doen.</p>
+    </div>
+    <img class="over-groot" src="fotos/over-ons-2.webp" width="1024" height="1277" alt="Lange amandelnagels met een lichtgroene marmerlook" loading="lazy">
+    <img class="over-klein" src="fotos/hero-small.webp" width="736" height="736" alt="Mintgroene nagels met vlinders" loading="lazy">
+  </section>
+
+  <section class="behandelingen" id="behandelingen">
+    <div class="sectie-kop">
+      <h2>Behandelingen en prijzen</h2>
+      <p>Inclusief btw, met een week garantie op je nagels. Kies een behandeling om hem in je afspraak te zetten.</p>
+    </div>
+    <div id="lijst"></div>
+  </section>
+
+  <section class="voorna" id="voor-en-na">
+    <div class="voorna-tekst">
+      <h2>Voor en na</h2>
+      <p>Schuif over de foto om het verschil te zien.</p>
+      <div class="keuze" id="voorna-keuzes" role="group" aria-label="Kies een behandeling">
+        <button type="button" data-foto="gellak" aria-pressed="true">Gellak</button>
+        <button type="button" data-foto="biab" aria-pressed="false">BIAB</button>
+        <button type="button" data-foto="pedicure" aria-pressed="false">Spa pedicure</button>
+      </div>
+    </div>
+    <div class="schuif" id="schuif">
+      <img id="foto-na" src="fotos/gellak-na.webp" alt="Na de behandeling: gellak" loading="lazy">
+      <img id="foto-voor" src="fotos/gellak-voor.webp" alt="Voor de behandeling: gellak" loading="lazy">
+      <input type="range" min="0" max="100" value="50" aria-label="Vergelijk voor en na">
+      <i aria-hidden="true"></i>
+      <button type="button" data-stand="100" aria-label="Toon de voor-foto">Voor</button>
+      <button type="button" data-stand="0" aria-label="Toon de na-foto">Na</button>
+    </div>
+  </section>
+
+  <section class="waarom">
+    <div class="waarom-fotos">
+      <img src="fotos/make-over-1.webp" width="1600" height="2018" alt="Amandelvormige nagels in fris limoengroen" loading="lazy">
+      <img src="fotos/make-over-2.webp" width="570" height="666" alt="Twee handen met zachtgele amandelnagels" loading="lazy">
+    </div>
+    <div>
+    <h2>Waarom Miss Nails</h2>
+    <dl>
+      <div><dt>Ervaren stylistes</dt><dd>Ze blijven bij met de nieuwste technieken en trends.</dd></div>
+      <div><dt>Hygiëne voorop</dt><dd>Gesteriliseerde instrumenten en wegwerpvijlen bij elke behandeling.</dd></div>
+      <div><dt>Vegan producten</dt><dd>HEMA-vrije gel en producten die je nagels gezond en sterk houden.</dd></div>
+      <div><dt>Ontspannen sfeer</dt><dd>Een kopje koffie of thee, fijne muziek en alle tijd voor jou.</dd></div>
+    </dl>
+    </div>
+  </section>
+
+  <section class="extra" aria-label="Verjaardagskorting en cadeaukaart">
+    <div class="jarig">
+      <h2>Jarig? Dan krijg je 10% korting.</h2>
+      <p>Op je behandeling, van 2 dagen vóór tot 2 dagen ná je verjaardag.</p>
+    </div>
+    <div class="cadeau">
+      <img src="fotos/cadeaukaart-voorkant.webp" width="1774" height="887" alt="Cadeaukaart van Miss Nails & Spa met witte lelies" loading="lazy">
+      <div>
+        <h2>Cadeaukaart</h2>
+        <p>Geef een behandeling cadeau. De kaart is een jaar geldig.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="afspraak" id="afspraak">
+    <div class="afspraak-tekst">
+      <h2>Afspraak maken</h2>
+      <p>Je aanvraag opent als bericht in WhatsApp, zodat je hem nog kunt aanpassen. We bevestigen de tijd daar. Liever even overleggen? Bel ons.</p>
+      <canvas id="form-beeld" aria-hidden="true"></canvas>
+    </div>
+    <form id="formulier" novalidate>
+      <div class="veld breed">
+        <label for="f-behandeling">Behandeling</label>
+        <select name="behandeling" id="f-behandeling" required data-fout="Kies een behandeling."><option value="">Kies een behandeling</option></select>
+      </div>
+      <div class="veld kleurveld">
+        <label for="f-kleur">Kleur</label>
+        <select name="kleur" id="f-kleur"></select>
+      </div>
+      <div class="veld kleurveld">
+        <label for="f-afwerking">Afwerking</label>
+        <select name="afwerking" id="f-afwerking"><option>Glans</option><option>French</option><option>Chroom</option></select>
+      </div>
+      <div class="veld">
+        <label for="f-dag">Dag</label>
+        <input type="date" name="dag" id="f-dag" required data-fout="Kies een dag vanaf vandaag.">
+      </div>
+      <div class="veld">
+        <label for="f-dagdeel">Dagdeel</label>
+        <select name="dagdeel" id="f-dagdeel"><option>Geen voorkeur</option><option>Ochtend</option><option>Middag</option></select>
+      </div>
+      <div class="veld breed">
+        <label for="f-naam">Je naam</label>
+        <input type="text" name="naam" id="f-naam" autocomplete="given-name" required data-fout="Vul je naam in.">
+      </div>
+      <div class="veld breed">
+        <label for="f-opmerking">Opmerking (mag je overslaan)</label>
+        <textarea name="opmerking" id="f-opmerking" rows="2"></textarea>
+      </div>
+      <div class="breed">
+        <div class="knoppen">
+          <button class="knop licht" type="submit">Open in WhatsApp</button>
+          <a class="knop lijn" id="bel" href="#afspraak">Bel de salon</a>
+        </div>
+        <p id="melding" role="status"></p>
+      </div>
+    </form>
+  </section>
+
+  <section class="vragen" id="vragen">
+    <div>
+      <h2>Veelgestelde vragen</h2>
+      <img src="fotos/hero.webp" width="1500" height="1500" alt="Hand met groene French tips en gouden ringen" loading="lazy">
+    </div>
+    <div>
+      <details name="vragen" open>
+        <summary>Moet ik van tevoren een afspraak maken?</summary>
+        <p>Ja, wij werken op afspraak. Stuur ons een WhatsApp-bericht en we plannen je zo snel mogelijk in. Soms is er last-minute nog plek.</p>
+      </details>
+      <details name="vragen">
+        <summary>Hoe lang blijft gellak of BIAB mooi?</summary>
+        <p>Gellak blijft gemiddeld 2 tot 3 weken mooi. BIAB 3 tot 4 weken, waarna je kunt laten opvullen.</p>
+      </details>
+      <details name="vragen">
+        <summary>Zijn jullie producten veilig voor mijn nagels?</summary>
+        <p>We werken met HEMA-vrije, vegan producten van professionele merken en verwijderen alles nagelvriendelijk.</p>
+      </details>
+      <details name="vragen">
+        <summary>Wat als ik mijn afspraak moet annuleren?</summary>
+        <p>Annuleren of verzetten kan kosteloos tot 24 uur van tevoren via WhatsApp. Daarna rekenen we 50% van de behandeling.</p>
+      </details>
+      <details name="vragen">
+        <summary>Kan ik pinnen in de studio?</summary>
+        <p>Ja, je kunt pinnen, contactloos betalen en ook contant afrekenen.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="bezoek" id="bezoek">
+  <h2>Bezoek ons in Uden</h2>
+  <dl id="bezoek-lijst"></dl>
+  <nav aria-label="Onderaan"><a href="brandbook/">Brandbook</a><a href="#top">Naar boven</a></nav>
+</footer>
+
+<script src="gegevens.js"></script>
+<script src="beeld.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

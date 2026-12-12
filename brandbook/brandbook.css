@@ -1,0 +1,186 @@
+/* Brandbook Miss Nails & Spa Uden
+   1rem = 4 mm op papier. Een pagina is 74.25 x 52.5rem, dus precies A4 liggend.
+   Op het scherm krimpt alles mee; op een telefoon komt de inhoud onder elkaar. */
+
+@page { size: A4 landscape; margin: 0; }
+
+:root {
+  --papier: #fffefc;
+  --bos: #0f3e17;
+  --limoen: #e1f4df;
+  --mint: #cfe7d3;
+  --salie: #b1dbb8;
+  --lei: #b6ced5;
+  --puls: #d3fa99;
+  --kool: #222222;
+  --stil: #46594a;
+  --lijn: #c6dcc7;
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "Hanken Grotesk", Arial, sans-serif;
+  --rond: .95rem;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { font-size: min(4mm, calc((100vw - 48px) / 74.25)); scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { background: #dfe7de; color: var(--kool); font: 400 .98rem/1.5 var(--sans); }
+img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: var(--rond); }
+ul { list-style: none; }
+:focus-visible { outline: 3px solid var(--bos); outline-offset: 3px; }
+
+.balk { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 10px 24px; background: var(--papier); color: var(--bos); font-size: 16px; }
+.balk a { color: inherit; padding: 10px 0; text-underline-offset: 5px; }
+.balk .pdf { padding: 11px 20px; border-radius: 999px; background: var(--bos); color: var(--papier); text-decoration: none; }
+.balk .pdf:hover { background: #0c2f10; }
+main { display: grid; justify-content: center; gap: 24px; padding: 24px; }
+
+/* Pagina */
+.pagina { position: relative; width: 74.25rem; height: 52.5rem; overflow: hidden; display: flex; flex-direction: column; padding: 3.4rem 4rem 1.7rem; background: var(--papier); border-radius: var(--rond); }
+.pagina > h2 { font-size: 3.5rem; margin-bottom: 2.1rem; }
+.inhoudvlak { flex: 1; min-height: 0; }
+.voet { display: flex; justify-content: space-between; margin-top: 1.5rem; font-size: .82rem; color: var(--stil); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 300; color: var(--bos); letter-spacing: -.028em; line-height: 1.05; text-wrap: balance; }
+h3 { font-size: 1.7rem; letter-spacing: -.015em; line-height: 1.15; margin-bottom: .5rem; }
+p + p { margin-top: .7rem; }
+.intro { font: 300 1.65rem/1.35 var(--serif); letter-spacing: -.01em; color: var(--bos); }
+.klein { font-size: .85rem; line-height: 1.45; color: var(--stil); }
+.lijst li { padding: .6rem 0; border-top: 1px solid var(--lijn); }
+.lijst li:first-child { border-top: 0; padding-top: 0; }
+.lijst b, dt { font-weight: 500; color: var(--bos); }
+.vlak { border-radius: var(--rond); padding: 1.9rem; color: var(--bos); }
+.creme { background: var(--papier); } .limoen { background: var(--limoen); } .mint { background: var(--mint); } .salie { background: var(--salie); } .lei { background: var(--lei); }
+.bos { background: var(--bos); color: var(--papier); } .bos h3 { color: var(--papier); }
+
+.k2, .k3, .k4 { display: grid; gap: 1rem; }
+.k2 { grid-template-columns: 1fr 1fr; } .k3 { grid-template-columns: repeat(3, 1fr); } .k4 { grid-template-columns: repeat(4, 1fr); }
+.ruim { gap: 3.4rem; }
+.hoog { height: 100%; }
+.stapel { display: grid; gap: 1rem; align-content: start; }
+
+/* Omslag */
+.omslag { flex-direction: row; padding: 1.1rem; gap: 1.1rem; }
+.omslag > * { border-radius: var(--rond); overflow: hidden; }
+.omslag > img { width: 42%; }
+.omslag > div { flex: 1; background: var(--salie); padding: 3.2rem; display: flex; flex-direction: column; color: var(--bos); }
+.omslag .logo { width: 17rem; height: auto; border-radius: 0; margin-bottom: auto; }
+.omslag h1 { font-size: 8.2rem; line-height: .95; letter-spacing: -.045em; }
+.omslag p { margin-top: 1.6rem; font-size: 1.15rem; }
+
+/* Inhoud */
+.toc { columns: 2; column-gap: 3.4rem; }
+.toc a { display: flex; justify-content: space-between; break-inside: avoid; padding: .88rem 0; border-bottom: 1px solid var(--lijn); color: var(--bos); text-decoration: none; font: 400 1.35rem/1.2 var(--serif); }
+.toc a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.toc span:last-child { font-variant-numeric: lining-nums tabular-nums; }
+
+/* Logo */
+.logovlak { display: grid; place-items: center; border-radius: var(--rond); padding: 1.4rem; }
+.logovlak img { width: 100%; height: auto; max-width: 15rem; border-radius: 0; }
+.vrij { position: relative; padding: 3.4rem; border: 1.5px dashed #5f8a6b; }
+.vrij img { max-width: 24rem; }
+.vrij i { position: absolute; width: 3.4rem; height: 3.4rem; display: grid; place-items: center; background: var(--salie); color: var(--bos); font: 400 1.3rem var(--serif); }
+.vrij i:nth-of-type(1) { top: 0; left: 0; } .vrij i:nth-of-type(2) { bottom: 0; right: 0; }
+.varianten { display: grid; grid-template: 1fr 1fr / repeat(3, 1fr); gap: 1rem 1rem; }
+.varianten figure, .gebruik figure { display: flex; flex-direction: column; min-height: 0; }
+.varianten .logovlak, .gebruik .logovlak { flex: 1; min-height: 0; position: relative; overflow: hidden; }
+figcaption { margin-top: .55rem; font-size: .9rem; line-height: 1.4; }
+figcaption b { font-weight: 500; color: var(--bos); }
+.gebruik { display: grid; grid-template: 1fr 1fr / repeat(4, 1fr); gap: 1.1rem 1rem; }
+.gebruik .logovlak img { max-width: 10rem; position: relative; }
+.gebruik .logovlak .achter { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+
+/* Kleur */
+.stalen { display: grid; grid-template: 1.35fr 1fr / repeat(6, 1fr); gap: 1rem; }
+.staal { border-radius: var(--rond); padding: 1.2rem 1.3rem; display: flex; flex-direction: column; color: var(--bos); font-size: .88rem; line-height: 1.45; }
+.staal h3 { margin-bottom: .2rem; color: inherit; }
+.staal p { margin-top: auto; }
+.staal.licht { color: var(--papier); }
+.lakken { display: grid; grid-template-columns: repeat(7, 1fr); gap: 1rem; text-align: center; }
+.nagel { height: 13.5rem; width: 5.2rem; margin: 0 auto .8rem; border-radius: 50% 50% 46% 46% / 66% 66% 34% 34%; }
+.verhouding { display: flex; height: 5rem; border-radius: var(--rond); overflow: hidden; border: 1px solid var(--lijn); }
+.combi { display: grid; grid-template: repeat(3, 1fr) / repeat(4, 1fr); gap: 1rem; }
+.combi div { border-radius: var(--rond); padding: 1.2rem 1.3rem; display: flex; flex-direction: column; justify-content: space-between; font-size: .92rem; }
+.combi b { font: 300 1.75rem/1.1 var(--serif); letter-spacing: -.015em; }
+.combi .rand { box-shadow: inset 0 0 0 1px var(--lijn); }
+
+/* Letters */
+.aa { font-size: 10rem; line-height: .9; letter-spacing: -.05em; margin-bottom: 1.2rem; }
+.abc { font-size: 1.5rem; line-height: 1.4; margin-bottom: 1.4rem; }
+.serif { font-family: var(--serif); font-weight: 300; }
+dl.rijen > div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: .6rem 0; border-top: 1px solid color-mix(in srgb, var(--bos) 18%, transparent); }
+.opbouw > div { display: grid; grid-template-columns: 8rem 1fr 22rem; gap: 1.6rem; align-items: baseline; padding: .82rem 0; border-bottom: 1px solid var(--lijn); }
+.opbouw > div > :first-child { color: var(--stil); font-size: .9rem; }
+.opbouw > div > :last-child { color: var(--stil); font-size: .9rem; }
+.opbouw > div > :nth-child(2) { color: var(--bos); }
+
+/* Onderdelen */
+.knop { display: inline-block; padding: .78rem 1.35rem; border: 1.5px solid var(--bos); border-radius: 999px; background: var(--bos); color: var(--papier); font-size: .98rem; line-height: 1.3; }
+.knop.lijn { background: none; border-color: currentColor; } .knop.licht { background: var(--papier); border-color: var(--papier); color: var(--bos); }
+.knop.wit { background: var(--papier); color: var(--bos); border-color: var(--papier); }
+.label { display: inline-block; padding: .4rem .85rem; border-radius: 999px; background: var(--puls); color: var(--bos); font-size: .95rem; line-height: 1.3; }
+.rij-knoppen { display: flex; flex-wrap: wrap; gap: .6rem; }
+.boog { border-radius: 50% 50% var(--rond) var(--rond) / 3.4rem 3.4rem var(--rond) var(--rond); padding-top: 4rem; }
+.foto { position: relative; min-height: 0; }
+.foto img { position: absolute; inset: 0; }
+.scherm { border-radius: var(--rond); overflow: hidden; border: 1px solid var(--lijn); aspect-ratio: 1360 / 820; }
+.scherm img { border-radius: 0; }
+.telefoon { aspect-ratio: 390 / 844; width: 100%; max-width: 13.6rem; justify-self: center; }
+.kolommen { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2rem; font-size: .88rem; line-height: 1.45; }
+.kolommen b { font-weight: 500; color: var(--bos); }
+
+/* Drukwerk en social */
+.kaartje { aspect-ratio: 85 / 55; border-radius: .5rem; display: flex; padding: 1.4rem; color: var(--bos); }
+.kaartje.voor { display: grid; place-items: center; background: var(--salie); }
+.kaartje.voor img { width: 56%; height: auto; border-radius: 0; }
+.kaartje.achter { background: var(--papier); flex-direction: column; justify-content: space-between; box-shadow: inset 0 0 0 1px var(--lijn); }
+.kaartje.achter .serif { font-size: 1.75rem; line-height: 1.05; letter-spacing: -.02em; }
+.prijskaart { background: var(--limoen); border-radius: .5rem; padding: 1.9rem; color: var(--bos); }
+.prijskaart li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .55rem 0; border-top: 1px solid color-mix(in srgb, var(--bos) 16%, transparent); }
+.prijskaart li:first-child { border-top: 0; }
+.prijskaart em { font: 400 1.25rem/1.2 var(--serif); white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
+.vierkant { position: relative; aspect-ratio: 1; border-radius: .5rem; overflow: hidden; display: flex; flex-direction: column; padding: 1.4rem; }
+.vierkant > .achter { position: absolute; inset: 0; border-radius: 0; }
+.vierkant .serif { font-size: 2.75rem; line-height: 1; letter-spacing: -.035em; }
+.vierkant .pil { position: relative; margin-top: auto; align-self: flex-start; padding: .45rem .95rem; border-radius: 999px; background: var(--papier); color: var(--bos); font-size: .95rem; }
+.vierkant .logo { width: 5.6rem; height: auto; margin-top: auto; border-radius: 0; }
+.profiel { width: 10rem; height: 10rem; border-radius: 50%; background: var(--salie); display: grid; place-items: center; flex: none; }
+.profiel img { width: 72%; height: auto; border-radius: 0; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th { font-weight: 500; color: var(--bos); }
+th, td { padding: .6rem 1rem .6rem 0; border-bottom: 1px solid var(--lijn); vertical-align: top; }
+
+@media print {
+  html { font-size: 4mm; }
+  body { background: none; }
+  .balk { display: none; }
+  main { display: block; padding: 0; }
+  .pagina { border-radius: 0; break-after: page; }
+  .pagina:last-child { break-after: auto; }
+}
+@media screen and (max-width: 800px) {
+  html { font-size: 16px; }
+  .balk { padding: 8px 14px; font-size: 15px; }
+  main { display: block; padding: 14px; }
+  .pagina { width: auto; height: auto; padding: 28px 20px 16px; margin-bottom: 14px; }
+  .pagina > h2 { font-size: 38px; margin-bottom: 22px; }
+  .omslag { flex-direction: column; padding: 12px; }
+  .omslag > img { width: 100%; height: 72vw; object-position: bottom; }
+  .omslag > div { padding: 24px; }
+  .omslag h1 { font-size: 17vw; margin-top: 56px; }
+  .k2, .k3, .k4, .toc { grid-template-columns: 1fr; columns: 1; }
+  .ruim { gap: 28px; }
+  .varianten, .gebruik, .stalen, .combi { grid-template: none; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .varianten .logovlak, .gebruik .logovlak { min-height: 130px; }
+  .staal { min-height: 190px; padding: 14px; }
+  .combi div { min-height: 130px; padding: 14px; }
+  .lakken { grid-template-columns: repeat(3, 1fr); }
+  .opbouw > div { grid-template-columns: 1fr; gap: 4px; }
+  .foto { min-height: 240px; }
+  .vrij { padding: 2.6rem; } .vrij i { width: 2.6rem; height: 2.6rem; }
+  .aa { font-size: 110px; }
+  .kolommen { grid-template-columns: 1fr; font-size: 16px; }
+  .telefoon { max-width: 220px; }
+  .pagina .hoog[style*="grid-template-columns"], .pagina .hoog > [style*="grid-template-columns"], .drukwerk { grid-template-columns: 1fr !important; }
+  .pagina .hoog > * { grid-column: auto !important; min-width: 0; }
+  .pagina .hoog > div:not([class]) { padding-left: 0 !important; }
+  .pagina .hoog > .vlak { padding: 1.5rem; }
+  .opbouw [style*="nowrap"] { white-space: normal !important; }
+}
