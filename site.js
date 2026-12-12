@@ -151,6 +151,22 @@
   });
   $("f-behandeling").addEventListener("change", naBehandeling);
 
+  /* Reviews: alleen echte. Op deze computer tonen we bij een lege lijst voorbeelden van de vorm */
+  const voorbeeld = !S.reviews.length && ["localhost", "127.0.0.1"].includes(location.hostname);
+  const reviews = voorbeeld ? [
+    { tekst: "Hier komt een echte review van een klant, in haar eigen woorden.", naam: "Voornaam", behandeling: "BIAB" },
+    { tekst: "Een korte zin werkt ook goed.", naam: "Voornaam", behandeling: "Gellak" },
+    { tekst: "En hier een review die iets langer is, bijvoorbeeld over de sfeer in de studio, de kleur die ze koos en hoe lang haar nagels mooi bleven.", naam: "Voornaam", behandeling: "Pedicure" },
+  ] : S.reviews;
+  $("klanten").hidden = !reviews.length;
+  reviews.forEach((r) => {
+    const fig = el("figure"), bij = el("figcaption");
+    bij.append(el("b", r.naam), el("span", r.behandeling));
+    if (voorbeeld) fig.append(el("span", "Voorbeeld, niet online", { className: "label" }));
+    fig.append(el("blockquote", `“${r.tekst}”`), bij);
+    $("reviews").append(fig);
+  });
+
   /* Voor en na */
   const schuif = $("schuif"), regelaar = schuif.querySelector("input");
   const zet = (stand = regelaar.value) => {
@@ -223,8 +239,9 @@
     });
     $("bezoek-lijst").append(div);
   };
-  regel("Adres", [S.adres || "Adres volgt"]);
-  regel("Openingstijden", S.openingstijden.length ? S.openingstijden.map((o) => `${o.dagen}: ${o.tijd}`) : ["Tijden volgen"]);
+  const kaart = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`Miss Nails, ${S.adres}`);
+  regel("Adres", [S.adres ? el("a", S.adres, { href: kaart, target: "_blank", rel: "noopener" }) : "Adres volgt"]);
+  regel("Openingstijden", S.openingstijden.length ? S.openingstijden.map((o) => `${o.dagen}: ${o.tijd.replaceAll(" ", " ")}`) : ["Tijden volgen"]);
   regel("Telefoon", [S.telefoon ? el("a", S.telefoon, { href: tel }) : "Nummer volgt"]);
   if (S.instagram) regel("Instagram", [el("a", "@" + S.instagram, { href: "https://www.instagram.com/" + S.instagram })]);
 

@@ -5,13 +5,16 @@ window.SALON = {
   naam: "Miss Nails & Spa",
   plaats: "Uden",
 
-  adres: null,      // bijv. "Straatnaam 1, 5401 AA Uden"
+  adres: "Galerij 8a, 5401 GD Uden",
   telefoon: "06 118 382 06",
   whatsapp: "31611838206", // internationaal, alleen cijfers
   instagram: null,  // alleen de gebruikersnaam, zonder @
 
-  // bijv. { dagen: "Maandag t/m vrijdag", tijd: "10.00 - 18.00" }
-  openingstijden: [],
+  openingstijden: [
+    { dagen: "Maandag t/m vrijdag", tijd: "9.30 - 17.30" },
+    { dagen: "Zaterdag", tijd: "9.30 - 17.00" },
+    { dagen: "Zondag", tijd: "gesloten" },
+  ],
 
   // Overgenomen uit de prijslijst van Miss Nails Uden.
   // "extra" is het regeltje eronder; laat het weg als er niets bij hoeft.
@@ -82,6 +85,11 @@ window.SALON = {
       ],
     },
   ],
+
+  // Echte reviews van klanten, met hun toestemming. Neem de tekst letterlijk over.
+  // Zolang de lijst leeg is, staat het blok "Wat vinden klanten van ons?" niet online.
+  // bijv. { tekst: "Wat de klant schreef.", naam: "Voornaam", behandeling: "BIAB" }
+  reviews: [],
 
   // Zeven kleuren: ze vormen samen de waaier bovenaan. Meer dan zeven past niet.
   // De middelste is gekozen als de site opent.
