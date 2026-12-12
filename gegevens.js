@@ -6,15 +6,16 @@ window.SALON = {
   plaats: "Uden",
 
   adres: null,      // bijv. "Straatnaam 1, 5401 AA Uden"
-  telefoon: null,   // bijv. "0413 12 34 56"
-  whatsapp: null,   // internationaal, alleen cijfers, bijv. "31612345678"
+  telefoon: "06 118 382 06",
+  whatsapp: "31611838206", // internationaal, alleen cijfers
   instagram: null,  // alleen de gebruikersnaam, zonder @
 
   // bijv. { dagen: "Maandag t/m vrijdag", tijd: "10.00 - 18.00" }
   openingstijden: [],
 
-  // Overgenomen uit de prijslijst van Miss Nails & Spa Eindhoven.
+  // Overgenomen uit de prijslijst van Miss Nails Uden.
   // "extra" is het regeltje eronder; laat het weg als er niets bij hoeft.
+  // "zonderKleur: true" slaat kleur en afwerking over bij de afspraak.
   behandelingen: [
     {
       groep: "Gellak en BIAB",
@@ -24,11 +25,11 @@ window.SALON = {
         { foto: "biab", titel: "BIAB", alt: "BIAB-nagels in lila, blauw, mint, geel en perzik", tekst: "Builder in a bottle versterkt je eigen nagels, zodat ze langer en sterker kunnen groeien." },
       ],
       items: [
-        { naam: "BIAB", prijs: "€ 35" },
-        { naam: "Gellak met verharder", prijs: "€ 27" },
-        { naam: "Gellak French", prijs: "€ 27" },
-        { naam: "Gellak handen of voeten", prijs: "€ 22" },
-        { naam: "Gellak afhalen", extra: "Met nieuwe zetten + € 3", prijs: "€ 10" },
+        { naam: "BIAB", prijs: "€ 40" },
+        { naam: "Gellak met verharder", prijs: "€ 28" },
+        { naam: "Gellak French", prijs: "€ 30" },
+        { naam: "Gellak handen of voeten", prijs: "€ 23" },
+        { naam: "Gellak afhalen", extra: "Met nieuwe zetten + € 5", prijs: "€ 10" },
         { naam: "BIAB afhalen", extra: "Met nieuwe zetten + € 5", prijs: "€ 15" },
       ],
     },
@@ -40,15 +41,15 @@ window.SALON = {
         { foto: "nail-art", titel: "Nail art", alt: "Nagels met groene en witte stippen", tekst: "Handgeschilderde designs, chrome, glitter en 3D-details. Neem gerust je inspiratiefoto mee." },
       ],
       items: [
-        { naam: "Nieuwe set naturel", extra: "Met gellak kleur € 50", prijs: "€ 40" },
-        { naam: "Nieuwe set roze poeder", prijs: "€ 45" },
-        { naam: "Nieuwe set babyboom", prijs: "€ 53" },
-        { naam: "Nieuwe set pink & white of glitter", prijs: "€ 58" },
-        { naam: "Opvullen naturel", extra: "Met gellak kleur € 43", prijs: "€ 33" },
-        { naam: "Opvullen roze poeder", prijs: "€ 38" },
-        { naam: "Opvullen babyboom", prijs: "€ 48" },
+        { naam: "Nieuwe set naturel", extra: "Met gellak kleur € 55", prijs: "€ 45" },
+        { naam: "Nieuwe set roze poeder", prijs: "€ 50" },
+        { naam: "Nieuwe set babyboom", prijs: "€ 55" },
+        { naam: "Nieuwe set pink & white of glitter", prijs: "€ 60" },
+        { naam: "Opvullen naturel", extra: "Met gellak kleur € 45", prijs: "€ 35" },
+        { naam: "Opvullen roze poeder", prijs: "€ 40" },
+        { naam: "Opvullen babyboom", prijs: "€ 50" },
         { naam: "Opvullen pink & white of glitter", prijs: "€ 50" },
-        { naam: "Acryl of gel afhalen", extra: "Met nieuwe zetten + € 5", prijs: "€ 15" },
+        { naam: "Acryl of gel afhalen", extra: "Met nieuwe zetten + € 8", prijs: "€ 15" },
         { naam: "Acryl of gel repareren", prijs: "vanaf € 5" },
         { naam: "Nail art", extra: "Extra lang + vanaf € 5", prijs: "vanaf € 2" },
       ],
@@ -60,9 +61,10 @@ window.SALON = {
         { foto: "manicure", titel: "Manicure", alt: "Nagelriemen worden verzorgd tijdens een manicure", tekst: "Nagelriemen verzorgen, vijlen, polijsten en een ontspannende handmassage met verzorgende olie." },
       ],
       items: [
-        { naam: "Manicure", prijs: "€ 15" },
-        { naam: "Luxe manicure", prijs: "€ 20" },
-        { naam: "Manicure met gellak", prijs: "€ 32" },
+        { naam: "Manicure", prijs: "€ 18" },
+        { naam: "Luxe manicure", prijs: "€ 35" },
+        { naam: "Manicure met gellak", prijs: "€ 35" },
+        { naam: "Handverzorging", extra: "Nieuw bij onze salon", prijs: "€ 30", zonderKleur: true },
       ],
     },
     {
@@ -72,21 +74,11 @@ window.SALON = {
         { foto: "spa-pedicure", titel: "Spa pedicure", alt: "Verzorgde voeten met lichtgroene French tips", tekst: "Voetbad, scrub, eeltbehandeling en gellak. Ontspannen en klaar voor sandalenweer." },
       ],
       items: [
-        { naam: "Pedicure", prijs: "€ 33" },
+        { naam: "Pedicure", prijs: "€ 35" },
         { naam: "Luxe pedicure", prijs: "€ 40" },
         { naam: "Kruidenpedicure", prijs: "€ 40" },
         { naam: "Pedicure met gellak", prijs: "€ 45" },
         { naam: "Pedicure met gellak French", prijs: "€ 50" },
-      ],
-    },
-    {
-      groep: "Wax en wimpers",
-      id: "wax",
-      zonderKleur: true, // geen kleur en afwerking vragen bij de afspraak
-      items: [
-        { naam: "Wenkbrauwen", prijs: "€ 10" },
-        { naam: "Bovenlip", prijs: "€ 5" },
-        { naam: "Wimpers verven", prijs: "€ 10" },
       ],
     },
   ],

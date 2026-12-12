@@ -107,18 +107,18 @@
   }
 
   /* Behandelingen: een regel aanklikken kiest hem in het formulier */
-  const groepVan = {};
+  const behandelingVan = {};
   const naBehandeling = () => {
-    const g = groepVan[$("f-behandeling").value];
-    document.querySelectorAll(".kleurveld").forEach((v) => (v.hidden = !!g?.zonderKleur));
+    const b = behandelingVan[$("f-behandeling").value];
+    document.querySelectorAll(".kleurveld").forEach((v) => (v.hidden = !!b?.zonderKleur));
   };
   S.behandelingen.forEach((g) => {
-    const groep = el("div", "", { className: `groep groep-${g.id}${g.beelden ? "" : " zonder-foto"}`, id: "prijs-" + g.id });
+    const groep = el("div", "", { className: `groep groep-${g.id}`, id: "prijs-" + g.id });
     const prijzen = el("div", "", { className: "prijzen" });
     const ul = el("ul");
     const opties = el("optgroup", "", { label: g.groep });
     g.items.forEach((b) => {
-      groepVan[b.naam] = g;
+      behandelingVan[b.naam] = b;
       const a = el("a", "", { className: "rij", href: "#afspraak" });
       a.append(el("b", b.naam), el("em", b.prijs || "Prijs volgt"));
       if (b.extra) a.append(el("span", b.extra));
@@ -193,7 +193,7 @@
     const f = Object.fromEntries(new FormData(e.target));
     const dag = new Date(f.dag + "T12:00").toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long" });
     const regels = [`Behandeling: ${f.behandeling}`];
-    if (!groepVan[f.behandeling].zonderKleur) regels.push(`Kleur: ${f.kleur}`, `Afwerking: ${f.afwerking}`);
+    if (!behandelingVan[f.behandeling].zonderKleur) regels.push(`Kleur: ${f.kleur}`, `Afwerking: ${f.afwerking}`);
     regels.push(`Dag: ${dag}`, `Dagdeel: ${f.dagdeel}`);
     if (f.opmerking.trim()) regels.push(`Opmerking: ${f.opmerking.trim()}`);
     const tekst = `Hoi, ik wil graag een afspraak maken.\n\n${regels.join("\n")}\n\nGroetjes, ${f.naam.trim()}`;

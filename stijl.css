@@ -127,8 +127,6 @@ h1 { font-size: clamp(50px, 6.3vw, 100px); line-height: .98; letter-spacing: -.0
 .rij:hover b { text-decoration-color: currentColor; }
 .rij em { font: 400 21px/1.2 var(--serif); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 .rij span { grid-column: 1 / -1; font-size: 15px; line-height: 1.4; }
-.zonder-foto .prijzen { display: contents; }
-.zonder-foto ul { margin-top: 0; }
 
 .voorna { display: grid; grid-template-columns: 4fr 7fr; gap: var(--gat); padding: var(--ruimte) var(--rand) 0; }
 .voorna-tekst { background: var(--lei); color: var(--bos); border-radius: var(--rond); padding: var(--vak); display: flex; flex-direction: column; }
@@ -234,7 +232,6 @@ details p { padding: 0 48px 26px 0; max-width: 38em; }
   .over-tekst { grid-column: 1 / -1; padding: 0 0 20px; }
   .sectie-kop { padding-inline: 0; }
   .groep-acryl .beelden { order: 0; }
-  .zonder-foto { gap: 12px; }
   .voorna-tekst .keuze { margin-top: 0; padding-top: 22px; }
   .afspraak canvas, .vragen img { display: none; }
 }
