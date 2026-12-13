@@ -13,6 +13,16 @@
 <link rel="stylesheet" href="stijl.css">
 </head>
 <body id="top">
+<!-- Het klavertje vier: één tekening, overal hergebruikt -->
+<svg class="sr" aria-hidden="true">
+  <symbol id="klaver" viewBox="-49 -47 98 98">
+    <path id="blad" d="M0-3C-2.5-10-19.5-16-19.5-31.5C-19.5-43.5-6-46.5 0-37.5C6-46.5 19.5-43.5 19.5-31.5C19.5-16 2.5-10 0-3Z" transform="rotate(-42.5)"/>
+    <path d="M0-3C-2.5-10-19.5-16-19.5-31.5C-19.5-43.5-6-46.5 0-37.5C6-46.5 19.5-43.5 19.5-31.5C19.5-16 2.5-10 0-3Z" transform="rotate(42.5)"/>
+    <path d="M0-3C-2.5-10-19.5-16-19.5-31.5C-19.5-43.5-6-46.5 0-37.5C6-46.5 19.5-43.5 19.5-31.5C19.5-16 2.5-10 0-3Z" transform="rotate(127)"/>
+    <path d="M0-3C-2.5-10-19.5-16-19.5-31.5C-19.5-43.5-6-46.5 0-37.5C6-46.5 19.5-43.5 19.5-31.5C19.5-16 2.5-10 0-3Z" transform="rotate(-127)"/>
+    <path d="M0 0C-.5 16 1 32 7 47" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/>
+  </symbol>
+</svg>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 
 <header class="kop">
@@ -29,6 +39,7 @@
 <main id="inhoud">
   <section class="hero">
     <div class="hero-tekst">
+      <svg class="klaver" aria-hidden="true"><use href="#klaver"/></svg>
       <span class="label">Nieuw in Uden</span>
       <h1>Welke kleur wordt het?</h1>
       <p>Kies een nagel en een afwerking. Wij zetten ze klaar in je afspraak.</p>
@@ -99,16 +110,17 @@
     <div>
     <h2>Waarom Miss Nails</h2>
     <dl>
-      <div><dt>Ervaren stylistes</dt><dd>Ze blijven bij met de nieuwste technieken en trends.</dd></div>
-      <div><dt>Hygiëne voorop</dt><dd>Gesteriliseerde instrumenten en wegwerpvijlen bij elke behandeling.</dd></div>
-      <div><dt>Vegan producten</dt><dd>HEMA-vrije gel en producten die je nagels gezond en sterk houden.</dd></div>
-      <div><dt>Ontspannen sfeer</dt><dd>Een kopje koffie of thee, fijne muziek en alle tijd voor jou.</dd></div>
+      <div><dt><svg class="klaver-punt" viewBox="-49 -47 98 98" aria-hidden="true"><use href="#klaver" x="-49" y="-47" width="98" height="98"/><use class="blaadje" href="#blad"/></svg>Ervaren stylistes</dt><dd>Ze blijven bij met de nieuwste technieken en trends.</dd></div>
+      <div><dt><svg class="klaver-punt" viewBox="-49 -47 98 98" aria-hidden="true"><use href="#klaver" x="-49" y="-47" width="98" height="98"/><use class="blaadje" href="#blad" transform="rotate(85)"/></svg>Hygiëne voorop</dt><dd>Gesteriliseerde instrumenten en wegwerpvijlen bij elke behandeling.</dd></div>
+      <div><dt><svg class="klaver-punt" viewBox="-49 -47 98 98" aria-hidden="true"><use href="#klaver" x="-49" y="-47" width="98" height="98"/><use class="blaadje" href="#blad" transform="rotate(-84.5)"/></svg>Vegan producten</dt><dd>HEMA-vrije gel en producten die je nagels gezond en sterk houden.</dd></div>
+      <div><dt><svg class="klaver-punt" viewBox="-49 -47 98 98" aria-hidden="true"><use href="#klaver" x="-49" y="-47" width="98" height="98"/><use class="blaadje" href="#blad" transform="rotate(169.5)"/></svg>Ontspannen sfeer</dt><dd>Een kopje koffie of thee, fijne muziek en alle tijd voor jou.</dd></div>
     </dl>
     </div>
   </section>
 
   <section class="extra" aria-label="Verjaardagskorting en cadeaukaart">
     <div class="jarig">
+      <svg class="klaver" aria-hidden="true"><use href="#klaver"/></svg>
       <h2>Jarig? Dan krijg je 10% korting.</h2>
       <p>Op je behandeling, van 2 dagen vóór tot 2 dagen ná je verjaardag.</p>
     </div>
@@ -202,6 +214,7 @@
 </main>
 
 <footer class="bezoek" id="bezoek">
+  <svg class="klaver" aria-hidden="true"><use href="#klaver"/></svg>
   <div class="bezoek-kop">
     <h2>Bezoek ons in Uden</h2>
     <img src="fotos/logo-miss-nails-uden.svg" width="1983" height="269" alt="Miss Nails Uden">

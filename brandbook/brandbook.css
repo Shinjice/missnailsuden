@@ -90,6 +90,25 @@ figcaption b { font-weight: 500; color: var(--bos); }
 .gebruik .logovlak img { max-width: 12.5rem; position: relative; }
 .gebruik .logovlak .achter { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
 
+/* Klavertje vier */
+.klavervlak { display: grid; place-items: center; }
+.klavervlak svg { width: 82%; }
+.redenen svg { display: block; width: 4rem; margin-bottom: .5rem; }
+.redenen p { color: var(--bos); line-height: 1.35; }
+.klaverregels.hoog { height: calc(100% - 3rem); }
+.klaverregels .logovlak { padding: 0; }
+.klaverregels .logovlak > img { border-radius: 0; }
+.klaverregels svg { display: block; width: 100%; }
+.klaverregels .groot { position: absolute; width: 14rem; right: -3.4rem; bottom: -3rem; transform: rotate(-14deg); }
+.klaverregels .rond { width: 9rem; padding: 1.7rem; border-radius: 50%; background: var(--bos); }
+.klaverregels .klein-k { position: relative; width: 7rem; }
+.klaverregels .bij-logo { position: absolute; width: 3.2rem; right: 1.5rem; top: calc(50% - 4.1rem); transform: rotate(14deg); }
+.patroon { position: absolute; inset: -1rem; display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 1.5rem 1.9rem; }
+.patroon svg { width: 2.6rem; }
+.klaverregel { margin-top: 1.2rem; font-size: 1.1rem; color: var(--bos); }
+.postklaver { position: absolute; width: 7rem; right: -2.2rem; bottom: 3.1rem; transform: rotate(-14deg); }
+.vierkant > .serif, .vierkant > .logo { position: relative; }
+
 /* Kleur */
 .stalen { display: grid; grid-template: 1.35fr 1fr / repeat(6, 1fr); gap: 1rem; }
 .staal { border-radius: var(--rond); padding: 1.2rem 1.3rem; display: flex; flex-direction: column; color: var(--bos); font-size: .88rem; line-height: 1.45; }
@@ -174,6 +193,11 @@ th, td { padding: .6rem 1rem .6rem 0; border-bottom: 1px solid var(--lijn); vert
   .varianten .logovlak, .gebruik .logovlak { min-height: 130px; }
   .staal { min-height: 190px; padding: 14px; }
   .combi div { min-height: 130px; padding: 14px; }
+  .klaverregels .logovlak { min-height: 170px; }
+  .klaverregels .groot { width: 10rem; }
+  .klaverregels .rond { width: 7rem; padding: 1.3rem; }
+  .klaverregels.hoog { height: auto; }
+  .pagina .redenen { grid-template-columns: 1fr 1fr; gap: 16px; }
   .lakken { grid-template-columns: repeat(3, 1fr); }
   .opbouw > div { grid-template-columns: 1fr; gap: 4px; }
   .foto { min-height: 240px; }
