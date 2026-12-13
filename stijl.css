@@ -52,7 +52,7 @@ h3 { font-size: clamp(29px, 2.7vw, 38px); line-height: 1.12; letter-spacing: -.0
 }
 .merk { justify-self: start; }
 /* Het logo heeft een witte rand: op crème maakt de schaduw die zichtbaar */
-.merk img { width: clamp(176px, 19vw, 268px); background: none; border-radius: 0; filter: drop-shadow(0 1px 1px rgb(15 62 23 / .3)) drop-shadow(0 3px 6px rgb(15 62 23 / .2)); }
+.merk img { width: clamp(176px, 20vw, 290px); background: none; border-radius: 0; filter: drop-shadow(0 1px 1px rgb(15 62 23 / .3)) drop-shadow(0 3px 6px rgb(15 62 23 / .2)); }
 .kop nav { display: flex; gap: 6px; }
 .kop nav a { padding: 10px 14px; border-radius: 999px; font-size: 16px; text-decoration: none; transition: background var(--vlot); }
 .kop nav a:hover { background: var(--limoen); }
