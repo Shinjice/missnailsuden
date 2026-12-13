@@ -15,8 +15,8 @@
   --kool: #222222;
   --stil: #46594a;
   --lijn: #c6dcc7;
-  --serif: "Newsreader", Georgia, serif;
-  --sans: "Hanken Grotesk", Arial, sans-serif;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
   --rond: .95rem;
 }
 
@@ -35,13 +35,15 @@ main { display: grid; justify-content: center; gap: 24px; padding: 24px; }
 
 /* Pagina */
 .pagina { position: relative; width: 74.25rem; height: 52.5rem; overflow: hidden; display: flex; flex-direction: column; padding: 3.4rem 4rem 1.7rem; background: var(--papier); border-radius: var(--rond); }
-.pagina > h2 { font-size: 3.5rem; margin-bottom: 2.1rem; }
+.pagina > h2 { font-size: 3.1rem; margin-bottom: 2.1rem; }
 .inhoudvlak { flex: 1; min-height: 0; }
 .voet { display: flex; justify-content: space-between; margin-top: 1.5rem; font-size: .82rem; color: var(--stil); }
-h1, h2, h3 { font-family: var(--serif); font-weight: 300; color: var(--bos); letter-spacing: -.028em; line-height: 1.05; text-wrap: balance; }
-h3 { font-size: 1.7rem; letter-spacing: -.015em; line-height: 1.15; margin-bottom: .5rem; }
+h1, h2, h3, .serif { word-spacing: .06em; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; font-variant-numeric: lining-nums; color: var(--bos); letter-spacing: -.015em; line-height: 1.12; text-wrap: balance; }
+b { font-weight: 500; }
+h3 { font-size: 1.5rem; letter-spacing: -.005em; line-height: 1.2; margin-bottom: .5rem; }
 p + p { margin-top: .7rem; }
-.intro { font: 300 1.65rem/1.35 var(--serif); letter-spacing: -.01em; color: var(--bos); }
+.intro { font-size: 1.35rem; line-height: 1.45; color: var(--bos); }
 .klein { font-size: .85rem; line-height: 1.45; color: var(--stil); }
 .lijst li { padding: .6rem 0; border-top: 1px solid var(--lijn); }
 .lijst li:first-child { border-top: 0; padding-top: 0; }
@@ -62,12 +64,12 @@ p + p { margin-top: .7rem; }
 .omslag > img { width: 42%; }
 .omslag > div { flex: 1; background: var(--salie); padding: 3.2rem; display: flex; flex-direction: column; color: var(--bos); }
 .omslag .logo { width: 25rem; max-width: 100%; height: auto; border-radius: 0; margin-bottom: auto; }
-.omslag h1 { font-size: 8.2rem; line-height: .95; letter-spacing: -.045em; }
+.omslag h1 { font-size: 7.2rem; line-height: 1; letter-spacing: -.025em; }
 .omslag p { margin-top: 1.6rem; font-size: 1.15rem; }
 
 /* Inhoud */
 .toc { columns: 2; column-gap: 3.4rem; }
-.toc a { display: flex; justify-content: space-between; break-inside: avoid; padding: .88rem 0; border-bottom: 1px solid var(--lijn); color: var(--bos); text-decoration: none; font: 400 1.35rem/1.2 var(--serif); }
+.toc a { display: flex; justify-content: space-between; break-inside: avoid; padding: .88rem 0; border-bottom: 1px solid var(--lijn); color: var(--bos); text-decoration: none; font-size: 1.15rem; line-height: 1.4; }
 .toc a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .toc span:last-child { font-variant-numeric: lining-nums tabular-nums; }
 
@@ -77,7 +79,7 @@ p + p { margin-top: .7rem; }
 .schaduw { filter: drop-shadow(0 .06rem .07rem rgb(15 62 23 / .3)) drop-shadow(0 .2rem .4rem rgb(15 62 23 / .2)); }
 .vrij { position: relative; padding: 2.3rem; border: 1.5px dashed #5f8a6b; }
 .vrij img { max-width: 29rem; }
-.vrij i { position: absolute; width: 2.3rem; height: 2.3rem; display: grid; place-items: center; background: var(--salie); color: var(--bos); font: 400 1.3rem var(--serif); }
+.vrij i { position: absolute; width: 2.3rem; height: 2.3rem; display: grid; place-items: center; background: var(--salie); color: var(--bos); font-size: 1.15rem; }
 .vrij i:nth-of-type(1) { top: 0; left: 0; } .vrij i:nth-of-type(2) { bottom: 0; right: 0; }
 .varianten { display: grid; grid-template: 1fr 1fr / repeat(3, 1fr); gap: 1rem 1rem; }
 .varianten figure, .gebruik figure { display: flex; flex-direction: column; min-height: 0; }
@@ -99,13 +101,13 @@ figcaption b { font-weight: 500; color: var(--bos); }
 .verhouding { display: flex; height: 5rem; border-radius: var(--rond); overflow: hidden; border: 1px solid var(--lijn); }
 .combi { display: grid; grid-template: repeat(3, 1fr) / repeat(4, 1fr); gap: 1rem; }
 .combi div { border-radius: var(--rond); padding: 1.2rem 1.3rem; display: flex; flex-direction: column; justify-content: space-between; font-size: .92rem; }
-.combi b { font: 300 1.75rem/1.1 var(--serif); letter-spacing: -.015em; }
+.combi b { font: 400 1.5rem/1.15 var(--serif); }
 .combi .rand { box-shadow: inset 0 0 0 1px var(--lijn); }
 
 /* Letters */
-.aa { font-size: 10rem; line-height: .9; letter-spacing: -.05em; margin-bottom: 1.2rem; }
-.abc { font-size: 1.5rem; line-height: 1.4; margin-bottom: 1.4rem; }
-.serif { font-family: var(--serif); font-weight: 300; }
+.aa { font-size: 9rem; line-height: 1; letter-spacing: -.03em; margin-bottom: 1.2rem; }
+.abc { font-size: 1.35rem; overflow-wrap: anywhere; line-height: 1.4; margin-bottom: 1.4rem; }
+.serif { font-family: var(--serif); font-weight: 400; font-variant-numeric: lining-nums; }
 dl.rijen > div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: .6rem 0; border-top: 1px solid color-mix(in srgb, var(--bos) 18%, transparent); }
 .opbouw > div { display: grid; grid-template-columns: 8rem 1fr 22rem; gap: 1.6rem; align-items: baseline; padding: .82rem 0; border-bottom: 1px solid var(--lijn); }
 .opbouw > div > :first-child { color: var(--stil); font-size: .9rem; }
@@ -132,14 +134,14 @@ dl.rijen > div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padd
 .kaartje.voor { display: grid; place-items: center; background: var(--salie); }
 .kaartje.voor img { width: 82%; height: auto; border-radius: 0; }
 .kaartje.achter { background: var(--papier); flex-direction: column; justify-content: space-between; box-shadow: inset 0 0 0 1px var(--lijn); }
-.kaartje.achter .serif { font-size: 1.75rem; line-height: 1.05; letter-spacing: -.02em; }
+.kaartje.achter .serif { font-size: 1.55rem; line-height: 1.12; }
 .prijskaart { background: var(--limoen); border-radius: .5rem; padding: 1.9rem; color: var(--bos); }
 .prijskaart li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .55rem 0; border-top: 1px solid color-mix(in srgb, var(--bos) 16%, transparent); }
 .prijskaart li:first-child { border-top: 0; }
-.prijskaart em { font: 400 1.25rem/1.2 var(--serif); white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
+.prijskaart em { font: 400 1.08rem/1.2 var(--sans); white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
 .vierkant { position: relative; aspect-ratio: 1; border-radius: .5rem; overflow: hidden; display: flex; flex-direction: column; padding: 1.4rem; }
 .vierkant > .achter { position: absolute; inset: 0; border-radius: 0; }
-.vierkant .serif { font-size: 2.75rem; line-height: 1; letter-spacing: -.035em; }
+.vierkant .serif { font-size: 2.3rem; line-height: 1.08; letter-spacing: -.015em; }
 .vierkant .pil { position: relative; margin-top: auto; align-self: flex-start; padding: .45rem .95rem; border-radius: 999px; background: var(--papier); color: var(--bos); font-size: .95rem; }
 .vierkant .logo { width: 11rem; height: auto; margin-top: auto; border-radius: 0; }
 .profiel { width: 10rem; height: 10rem; border-radius: 50%; background: var(--salie); display: grid; place-items: center; flex: none; }
@@ -161,11 +163,11 @@ th, td { padding: .6rem 1rem .6rem 0; border-bottom: 1px solid var(--lijn); vert
   .balk { padding: 8px 14px; font-size: 15px; }
   main { display: block; padding: 14px; }
   .pagina { width: auto; height: auto; padding: 28px 20px 16px; margin-bottom: 14px; }
-  .pagina > h2 { font-size: 38px; margin-bottom: 22px; }
+  .pagina > h2 { font-size: 33px; margin-bottom: 22px; }
   .omslag { flex-direction: column; padding: 12px; }
   .omslag > img { width: 100%; height: 72vw; object-position: bottom; }
   .omslag > div { padding: 24px; }
-  .omslag h1 { font-size: 17vw; margin-top: 56px; }
+  .omslag h1 { font-size: 15vw; margin-top: 56px; }
   .k2, .k3, .k4, .toc { grid-template-columns: 1fr; columns: 1; }
   .ruim { gap: 28px; }
   .varianten, .gebruik, .stalen, .combi { grid-template: none; grid-template-columns: 1fr 1fr; gap: 12px; }
